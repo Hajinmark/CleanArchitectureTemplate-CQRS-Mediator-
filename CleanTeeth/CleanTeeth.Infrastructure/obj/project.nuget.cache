@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "ah9CBtJQdcw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Infrastructure\\CleanTeeth.Infrastructure.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\markg\\.nuget\\packages\\automapper\\12.0.0\\automapper.12.0.0.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\automapper.extensions.microsoft.dependencyinjection\\12.0.0\\automapper.extensions.microsoft.dependencyinjection.12.0.0.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\fluentvalidation\\12.1.1\\fluentvalidation.12.1.1.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\fluentvalidation.dependencyinjectionextensions\\12.1.1\\fluentvalidation.dependencyinjectionextensions.12.1.1.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\microsoft.extensions.configuration.abstractions\\9.0.13\\microsoft.extensions.configuration.abstractions.9.0.13.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.13\\microsoft.extensions.dependencyinjection.abstractions.9.0.13.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\microsoft.extensions.options\\6.0.0\\microsoft.extensions.options.6.0.0.nupkg.sha512",
+    "C:\\Users\\markg\\.nuget\\packages\\microsoft.extensions.primitives\\9.0.13\\microsoft.extensions.primitives.9.0.13.nupkg.sha512"
+  ],
+  "logs": []
+}

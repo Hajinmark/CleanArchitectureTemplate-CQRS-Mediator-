@@ -1,0 +1,262 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.api\\controllers\\dentalofficecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|solutionrelative:cleanteeth.api\\controllers\\dentalofficecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.application\\features\\users\\createuser\\command\\usercreatecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|solutionrelative:cleanteeth.application\\features\\users\\createuser\\command\\usercreatecommandhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.security\\repositories\\applicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|solutionrelative:cleanteeth.security\\repositories\\applicationuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|solutionrelative:cleanteeth.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.api\\jobs\\appointmentreminderjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|solutionrelative:cleanteeth.api\\jobs\\appointmentreminderjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|solutionrelative:cleanteeth.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.security\\registeridentityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|solutionrelative:cleanteeth.security\\registeridentityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{00EF0627-8968-4E8F-AE17-FF7778D340EB}|CleanTeeth.Persistence\\CleanTeeth.Persistence.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.persistence\\registerpersistenceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{00EF0627-8968-4E8F-AE17-FF7778D340EB}|CleanTeeth.Persistence\\CleanTeeth.Persistence.csproj|solutionrelative:cleanteeth.persistence\\registerpersistenceservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.application\\contracts\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|solutionrelative:cleanteeth.application\\contracts\\repositories\\iappointmentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.security\\registersecurityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF3BF6A1-6F19-4AEB-AC92-77F1BB2977F3}|CleanTeeth.Security\\CleanTeeth.Security.csproj|solutionrelative:cleanteeth.security\\registersecurityservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.application\\registerapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|solutionrelative:cleanteeth.application\\registerapplicationservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.api\\controllers\\useraccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4E8202A9-5B1E-4AFC-B268-CBB8703EDD4B}|CleanTeeth.API\\CleanTeeth.API.csproj|solutionrelative:cleanteeth.api\\controllers\\useraccountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.application\\features\\users\\createuser\\command\\usercreatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|solutionrelative:cleanteeth.application\\features\\users\\createuser\\command\\usercreatecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|c:\\users\\markg\\desktop\\c#\\clean-architecture\\cleanteeth\\cleanteeth.application\\contracts\\repositories\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A97A18EF-2189-4C46-B8A7-727FDAD6A8CD}|CleanTeeth.Application\\CleanTeeth.Application.csproj|solutionrelative:cleanteeth.application\\contracts\\repositories\\iidentityservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AppointmentReminderJob.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Jobs\\AppointmentReminderJob.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.API\\Jobs\\AppointmentReminderJob.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Jobs\\AppointmentReminderJob.cs",
+              "RelativeToolTip": "CleanTeeth.API\\Jobs\\AppointmentReminderJob.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAADgvxIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:10:27.987Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DentalOfficeController.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Controllers\\DentalOfficeController.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.API\\Controllers\\DentalOfficeController.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Controllers\\DentalOfficeController.cs",
+              "RelativeToolTip": "CleanTeeth.API\\Controllers\\DentalOfficeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:20:19.604Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegisterPersistenceServices.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Persistence\\RegisterPersistenceServices.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Persistence\\RegisterPersistenceServices.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Persistence\\RegisterPersistenceServices.cs",
+              "RelativeToolTip": "CleanTeeth.Persistence\\RegisterPersistenceServices.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAvwCIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:16:32.349Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "CleanTeeth.API\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "CleanTeeth.API\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-24T06:11:31.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IAppointmentRepository.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Contracts\\Repositories\\IAppointmentRepository.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Application\\Contracts\\Repositories\\IAppointmentRepository.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Contracts\\Repositories\\IAppointmentRepository.cs",
+              "RelativeToolTip": "CleanTeeth.Application\\Contracts\\Repositories\\IAppointmentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:09:44.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RegisterApplicationServices.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\RegisterApplicationServices.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Application\\RegisterApplicationServices.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\RegisterApplicationServices.cs",
+              "RelativeToolTip": "CleanTeeth.Application\\RegisterApplicationServices.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAgwDwAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:06:39.82Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UserAccountController.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Controllers\\UserAccountController.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.API\\Controllers\\UserAccountController.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Controllers\\UserAccountController.cs",
+              "RelativeToolTip": "CleanTeeth.API\\Controllers\\UserAccountController.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABsAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:01:53.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "UserCreateCommandHandler.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommandHandler.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommandHandler.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommandHandler.cs",
+              "RelativeToolTip": "CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommandHandler.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAABwAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T05:50:26.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ApplicationUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\Repositories\\ApplicationUserRepository.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Security\\Repositories\\ApplicationUserRepository.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\Repositories\\ApplicationUserRepository.cs",
+              "RelativeToolTip": "CleanTeeth.Security\\Repositories\\ApplicationUserRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAA1wCoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T05:21:29.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterIdentityServices.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\RegisterIdentityServices.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Security\\RegisterIdentityServices.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\RegisterIdentityServices.cs",
+              "RelativeToolTip": "CleanTeeth.Security\\RegisterIdentityServices.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:18:51.904Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Program.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.API\\Program.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.API\\Program.cs",
+              "RelativeToolTip": "CleanTeeth.API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T06:19:30.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "UserCreateCommand.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommand.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommand.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommand.cs",
+              "RelativeToolTip": "CleanTeeth.Application\\Features\\Users\\CreateUser\\Command\\UserCreateCommand.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwAkAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T05:45:20.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegisterSecurityServices.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\RegisterSecurityServices.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Security\\RegisterSecurityServices.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Security\\RegisterSecurityServices.cs",
+              "RelativeToolTip": "CleanTeeth.Security\\RegisterSecurityServices.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAAA4AAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T05:23:51.011Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IIdentityService.cs",
+              "DocumentMoniker": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Contracts\\Repositories\\IIdentityService.cs",
+              "RelativeDocumentMoniker": "CleanTeeth.Application\\Contracts\\Repositories\\IIdentityService.cs",
+              "ToolTip": "C:\\Users\\markg\\Desktop\\C#\\Clean-Architecture\\CleanTeeth\\CleanTeeth.Application\\Contracts\\Repositories\\IIdentityService.cs",
+              "RelativeToolTip": "CleanTeeth.Application\\Contracts\\Repositories\\IIdentityService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-24T05:19:24.232Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

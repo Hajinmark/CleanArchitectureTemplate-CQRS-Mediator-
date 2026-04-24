@@ -1,0 +1,17 @@
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Security.deps.json
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Security.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Security.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Domain.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Application.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\bin\Debug\net9.0\CleanTeeth.Domain.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.csproj.AssemblyReference.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.AssemblyInfoInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.AssemblyInfo.cs
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.csproj.CoreCompileInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTee.D9DE0655.Up2Date
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\refint\CleanTeeth.Security.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\CleanTeeth.Security.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Security\obj\Debug\net9.0\ref\CleanTeeth.Security.dll

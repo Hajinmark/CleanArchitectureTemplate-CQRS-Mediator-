@@ -1,0 +1,15 @@
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\bin\Debug\net9.0\CleanTeeth.Application.deps.json
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\bin\Debug\net9.0\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\bin\Debug\net9.0\CleanTeeth.Application.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\bin\Debug\net9.0\CleanTeeth.Domain.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\bin\Debug\net9.0\CleanTeeth.Domain.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.csproj.AssemblyReference.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.AssemblyInfoInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.AssemblyInfo.cs
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.csproj.CoreCompileInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTee.46E20A69.Up2Date
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\refint\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\CleanTeeth.Application.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Application\obj\Debug\net9.0\ref\CleanTeeth.Application.dll

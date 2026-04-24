@@ -1,0 +1,17 @@
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Persistence.deps.json
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Persistence.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Persistence.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Domain.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Application.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\bin\Debug\net9.0\CleanTeeth.Domain.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.csproj.AssemblyReference.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.AssemblyInfoInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.AssemblyInfo.cs
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.csproj.CoreCompileInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTee.C95305D6.Up2Date
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\refint\CleanTeeth.Persistence.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\CleanTeeth.Persistence.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Persistence\obj\Debug\net9.0\ref\CleanTeeth.Persistence.dll

@@ -1,0 +1,17 @@
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Infrastructure.deps.json
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Infrastructure.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Infrastructure.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Application.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Domain.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Application.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\bin\Debug\net9.0\CleanTeeth.Domain.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.AssemblyInfo.cs
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTee.55D6E33F.Up2Date
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\refint\CleanTeeth.Infrastructure.dll
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\CleanTeeth.Infrastructure.pdb
+C:\Users\markg\Desktop\C#\Clean-Architecture\CleanTeeth\CleanTeeth.Infrastructure\obj\Debug\net9.0\ref\CleanTeeth.Infrastructure.dll
